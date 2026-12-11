@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Day one: map the undo buttons. Move fast where a mistake can be "
-    "reversed; ask first where it can't. Trust grows at that border."
+    "Day one: learn what can be undone. Move fast where mistakes "
+    "reverse themselves; ask first where they don't. Trust lives there."
 )
 
 
